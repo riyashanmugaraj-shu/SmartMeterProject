@@ -84,7 +84,7 @@ Client-server (2-tier), with a layered server: communication, service and data l
 ## Security
 Connections use TLS (`SslStream`). A self-signed development certificate (`server/server.pfx`)
 is included so the project runs straight after cloning. It is for this coursework only.
-[Hana: describe how each connection is authenticated before the client connects.]
+
 
 ## Team
 | Member | Contribution |
