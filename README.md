@@ -96,7 +96,7 @@ is included so the project runs straight after cloning. It is for this coursewor
 | Riya | Live bill calculation pushed to clients (Strategy); server error logging for communication problems; grid alerts; command-line design; Docker integration |
 | Celyn | Test strategy; client live-bill display; grid alerts pushed to clients; unit and black-box testing |
 
-## Sources
+## AITS
 
 
 
