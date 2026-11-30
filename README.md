@@ -91,6 +91,9 @@ is included so the project runs straight after cloning. It is for this coursewor
 |---|---|
 | Hana | Client-server connection; per-connection server authentication; command-line design; Docker integration; Factory tests |
 | Daniya | Architecture diagram; realistic spaced readings from 12 smart meters (client, Adapter); concurrent server that receives readings; reading storage (Singleton); tests |
+
+
+We have followed AITS 2 as per assignment requiremnts
 | Riya | Live bill calculation pushed to clients (Strategy); server error logging for communication problems; grid alerts; command-line design; Docker integration |
 | Celyn | Test strategy; client live-bill display; grid alerts pushed to clients; unit and black-box testing |
 
