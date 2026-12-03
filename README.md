@@ -100,4 +100,5 @@ is included so the project runs straight after cloning. It is for this coursewor
 
 
 
-We have followed AITS 2 as per assignment requiremnts
+We have followed AITS 2 as per assignment requirements
+AI tools have been used to prompt thinking and research. 
